@@ -36,3 +36,8 @@ body {
     bottom: 0;
     width: 100%;
 }
+
+.texto {
+    color: black;
+    margin: 20px;
+}
